@@ -1,0 +1,18 @@
+CRITICAL VALIDATION RESULTS
+============================================================
+
+
+test1_vent_vs_hipp:
+{'auc1': 0.5423719934402331, 'auc2': 0.5442085762876578, 'diff': -0.001836582847424717, 'ci_low': np.float64(-0.006923421163697715), 'ci_high': np.float64(0.0033814235640588107), 'p_value': np.float64(0.478)}
+
+regional_aucs:
+{'Ventricles': {'auc': 0.5434687427925126, 'ci_low': np.float64(0.527019153383164), 'ci_high': np.float64(0.560626620421897)}, 'WholeBrain': {'auc': 0.5308033193349109, 'ci_low': np.float64(0.5035750400601776), 'ci_high': np.float64(0.5584026693068874)}, 'Entorhinal': {'auc': 0.5145386654110702, 'ci_low': np.float64(0.48590425812460547), 'ci_high': np.float64(0.5428466089981624)}, 'Hippocampus': {'auc': 0.5437414189918245, 'ci_low': np.float64(0.5277794234502377), 'ci_high': np.float64(0.5584972866899344)}, 'MidTemp': {'auc': 0.553829649873065, 'ci_low': np.float64(0.5273290714047674), 'ci_high': np.float64(0.5803820929132063)}, 'Fusiform': {'auc': 0.5459320133390936, 'ci_low': np.float64(0.5185857646993868), 'ci_high': np.float64(0.5730947676728311)}}
+
+test2_temporal_apoe:
+{'n_patients': 2836, 'n_events': np.int64(467), 'interaction_coef': np.float64(0.19910367371587373), 'delta_apoe4_neg': np.float64(-3.7606153102239412), 'delta_apoe4_pos': np.float64(-6.683599419448477)}
+
+test3_confounders:
+{'cv_coef': np.float64(0.023994842324661314), 'n_visits_coef': np.float64(0.2077230433283054), 'cv_only_auc': 0.5470015469532576, 'both_auc': 0.5626729391008143}
+
+test4_vascular:
+{'cv_controls_baseline': {'cv_only_auc': 0.5434660782870085, 'baseline_only_auc': 0.6211478178126243, 'both_auc': 0.6212888234438968, 'cv_coef': np.float64(0.023756853012358213), 'baseline_coef': np.float64(0.38266492395091584)}}

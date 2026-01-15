@@ -1,0 +1,5 @@
+Panel,RID,PTID,VISCODE,EXAMDATE,DX_bl,AGE
+A - Ventricular-predominant,4214,037_S_4214,bl,2011-10-03,LMCI,74.2
+B - Global neurodegeneration,6297,301_S_6297,bl,2018-05-02,EMCI,81.4
+C - Minimal atrophy,2363,123_S_2363,bl,2011-05-02,EMCI,58.8
+D - AD-typical (A+ comparison),6885,036_S_6885,bl,2020-09-22,LMCI,71.7
